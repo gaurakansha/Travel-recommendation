@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wanderlust – Travel Recommendations</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">🌍 Wanderlust</div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+    <div class="nav-search">
+      <input type="text" id="searchInput" placeholder="Search beaches, temples, countries..." />
+      <button onclick="handleSearch()">Search</button>
+      <button class="clear-btn" onclick="clearResults()">Clear</button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-tag">Your next adventure awaits</p>
+      <h1>Discover the World's<br/><span>Hidden Wonders</span></h1>
+      <p class="hero-sub">Explore breathtaking beaches, ancient temples, and vibrant countries curated just for you.</p>
+      <div class="hero-btns">
+        <button onclick="showCategory('beaches')">🏖 Explore Beaches</button>
+        <button onclick="showCategory('temples')">🛕 Explore Temples</button>
+        <button onclick="showCategory('countries')">🌏 Explore Countries</button>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=700&q=80" alt="Beautiful Beach"/>
+    </div>
+  </section>
+
+  <!-- SEARCH RESULTS -->
+  <section id="results-section" class="results-section hidden">
+    <h2 id="results-title">Results</h2>
+    <div id="results-grid" class="results-grid"></div>
+  </section>
+
+  <!-- FEATURED CATEGORIES -->
+  <section class="categories">
+    <h2>Browse by Category</h2>
+    <div class="cat-cards">
+      <div class="cat-card" onclick="showCategory('beaches')">
+        <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=400&q=80" alt="Beaches"/>
+        <div class="cat-label">🏖 Beaches</div>
+      </div>
+      <div class="cat-card" onclick="showCategory('temples')">
+        <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=400&q=80" alt="Temples"/>
+        <div class="cat-label">🛕 Temples</div>
+      </div>
+      <div class="cat-card" onclick="showCategory('countries')">
+        <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=400&q=80" alt="Countries"/>
+        <div class="cat-label">🌏 Countries</div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Wanderlust. Made with ❤️ for explorers.</p>
+  </footer>
+
+  <script src="travel_recommendation.js"></script>
+</body>
+</html>

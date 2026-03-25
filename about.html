@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us – Wanderlust</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">🌍 Wanderlust</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" class="active">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+    <div class="nav-search">
+      <input type="text" id="searchInput" placeholder="Search beaches, temples, countries..." />
+      <button onclick="handleSearch()">Search</button>
+      <button class="clear-btn" onclick="clearResults()">Clear</button>
+    </div>
+  </nav>
+
+  <!-- ABOUT HERO -->
+  <section class="page-hero">
+    <h1>About <span>Wanderlust</span></h1>
+    <p>We are passionate travelers helping you discover the world's most beautiful destinations.</p>
+  </section>
+
+  <!-- ABOUT CONTENT -->
+  <section class="about-section">
+    <div class="about-grid">
+      <div class="about-text">
+        <h2>Our Mission</h2>
+        <p>At Wanderlust, our mission is to inspire and empower every traveler to explore the world confidently. We curate hand-picked destinations — from pristine beaches to ancient temples — so you can focus on creating memories rather than planning details.</p>
+        <h2>Our Story</h2>
+        <p>Founded in 2020 by a group of globe-trotting friends, Wanderlust began as a simple travel blog. Today, it has grown into a full travel recommendation platform trusted by thousands of explorers worldwide. We believe travel is not just about the destination — it's about the journey, the people you meet, and the stories you bring home.</p>
+        <h2>What We Offer</h2>
+        <ul class="about-list">
+          <li>🏖 Curated beach destinations worldwide</li>
+          <li>🛕 Historic temples and cultural heritage sites</li>
+          <li>🌏 Country guides with local tips and insights</li>
+          <li>📷 High-quality photography from real travelers</li>
+          <li>🔍 Smart search to find your perfect destination</li>
+        </ul>
+      </div>
+      <div class="about-img">
+        <img src="https://images.unsplash.com/photo-1488085061387-422e29b40080?w=600&q=80" alt="Travel team"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM SECTION -->
+  <section class="team-section">
+    <h2>Meet Our Team</h2>
+    <div class="team-grid">
+      <div class="team-card">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&h=200&fit=crop&q=80" alt="Sarah"/>
+        <h3>Sarah Mitchell</h3>
+        <p>Co-Founder & Travel Editor</p>
+      </div>
+      <div class="team-card">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop&q=80" alt="James"/>
+        <h3>James Torres</h3>
+        <p>Lead Photographer</p>
+      </div>
+      <div class="team-card">
+        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&h=200&fit=crop&q=80" alt="Priya"/>
+        <h3>Priya Sharma</h3>
+        <p>Destination Curator</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Wanderlust. Made with ❤️ for explorers.</p>
+  </footer>
+
+  <script src="travel_recommendation.js"></script>
+</body>
+</html>

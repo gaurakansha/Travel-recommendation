@@ -1,0 +1,71 @@
+{
+  "beaches": [
+    {
+      "name": "Bora Bora, French Polynesia",
+      "country": "French Polynesia",
+      "description": "Famous for its turquoise lagoon and overwater bungalows, Bora Bora is a paradise island in the South Pacific.",
+      "imageUrl": "https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=600&q=80",
+      "imageUrl2": "https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=600&q=80"
+    },
+    {
+      "name": "Maldives",
+      "country": "Maldives",
+      "description": "Crystal-clear waters and white sandy beaches make the Maldives one of the world's top beach destinations.",
+      "imageUrl": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600&q=80",
+      "imageUrl2": "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=600&q=80"
+    },
+    {
+      "name": "Whitehaven Beach, Australia",
+      "country": "Australia",
+      "description": "Located in the Whitsundays, Whitehaven Beach is known for its pure white silica sand and stunning blue waters.",
+      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=80",
+      "imageUrl2": "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=600&q=80"
+    }
+  ],
+  "temples": [
+    {
+      "name": "Angkor Wat, Cambodia",
+      "country": "Cambodia",
+      "description": "The largest religious monument in the world, Angkor Wat is a stunning 12th-century temple complex surrounded by moats and jungle.",
+      "imageUrl": "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=600&q=80",
+      "imageUrl2": "https://images.unsplash.com/photo-1508159452718-d22f6734a00d?w=600&q=80"
+    },
+    {
+      "name": "Senso-ji Temple, Japan",
+      "country": "Japan",
+      "description": "Tokyo's oldest and most significant Buddhist temple, Senso-ji is a symbol of Japanese culture and tradition.",
+      "imageUrl": "https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=600&q=80",
+      "imageUrl2": "https://images.unsplash.com/photo-1492571350019-22de08371fd3?w=600&q=80"
+    },
+    {
+      "name": "Mahabodhi Temple, India",
+      "country": "India",
+      "description": "A UNESCO World Heritage Site in Bodh Gaya, the Mahabodhi Temple marks the place where Buddha attained enlightenment.",
+      "imageUrl": "https://images.unsplash.com/photo-1561361058-c24e01238c30?w=600&q=80",
+      "imageUrl2": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600&q=80"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Japan",
+      "country": "Japan",
+      "description": "A land of contrasts — from neon-lit cities to tranquil temples. Japan offers cherry blossoms, Mount Fuji, and world-class cuisine.",
+      "imageUrl": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=600&q=80",
+      "imageUrl2": "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?w=600&q=80"
+    },
+    {
+      "name": "Italy",
+      "country": "Italy",
+      "description": "Home to the Colosseum, the Vatican, and the canals of Venice. Italy is a treasure trove of history, art, and food.",
+      "imageUrl": "https://images.unsplash.com/photo-1555992336-03a23c7b20ee?w=600&q=80",
+      "imageUrl2": "https://images.unsplash.com/photo-1534445867742-43195f401b6c?w=600&q=80"
+    },
+    {
+      "name": "Brazil",
+      "country": "Brazil",
+      "description": "From the Amazon rainforest to the beaches of Rio de Janeiro, Brazil is a country of stunning natural beauty and vibrant culture.",
+      "imageUrl": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=600&q=80",
+      "imageUrl2": "https://images.unsplash.com/photo-1516306580123-e6e52b1b7b5f?w=600&q=80"
+    }
+  ]
+}
